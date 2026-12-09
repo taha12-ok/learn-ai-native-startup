@@ -47,6 +47,6 @@ I chose to do the Founder's Toolkit (steps 1 to 6) instead of testing out, becau
 
 ## Reflection
 
-- What I learned:
-- What was hard and how I got past it:
-- What I will learn next on my own:
+- What I learned: this course needs about 10 hours every week for about one year, a real expert who signs the rules, and spending limits before I spend money. My venture is Ledger Desk: bookkeeping and the monthly close for small shops.
+- What was hard and how I got past it: setting up the fork and the tools took time, and choosing between the seven tests and the Founder's Toolkit was not easy. I chose the toolkit (steps 1 to 6), because I have no coding background and I want to learn the basics step by step.
+- What I will learn next on my own: how to set up my founder workspace in step 1, and how to use Claude Code to build a small tool without breaking the rules.
