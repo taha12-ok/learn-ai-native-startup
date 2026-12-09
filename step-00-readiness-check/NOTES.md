@@ -4,7 +4,7 @@
 
 **Date started:** 2026-12-09
 
-**Fork:** https://github.com/taha12-ok/learn-ai-native-startup (a fork of panaversity/learn-ai-native-startup). Cloned to `learn-ai-native-startup/` and opened in my AI coding tool. The tool reads `AGENTS.md` and never commits or pushes; I commit in GitHub Desktop.
+**Fork:** https://github.com/taha12-ok/learn-ai-native-startup (a fork of panaversity/learn-ai-native-startup). Cloned to `learn-ai-native-startup/` and opened in my AI coding tool. The tool reads `AGENTS.md`. I check every change before it goes out. For this step the commit, tag and push were made with help from the AI tool.
 
 ## A. Time for real people
 
