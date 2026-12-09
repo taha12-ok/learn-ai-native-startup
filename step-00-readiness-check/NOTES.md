@@ -31,7 +31,7 @@
 
 ## Toolkit tests
 
-I chose to do the Founder's Toolkit (steps 1 to 6) instead of testing out, because I have no coding background. I did not take the seven tests below. They stay empty on purpose.
+I chose to do the Founder's Toolkit (steps 1 to 6) instead of testing out. I already have a coding background, but the toolkit is the path I picked, and it sets up the academy tools in order. I did not take the seven tests below. They stay empty on purpose.
 
 | # | Test | Result |
 | --- | --- | --- |
@@ -48,5 +48,5 @@ I chose to do the Founder's Toolkit (steps 1 to 6) instead of testing out, becau
 ## Reflection
 
 - What I learned: this course needs about 10 hours every week for about one year, a real expert who signs the rules, and spending limits before I spend money. My venture is Ledger Desk: bookkeeping and the monthly close for small shops.
-- What was hard and how I got past it: setting up the fork and the tools took time, and choosing between the seven tests and the Founder's Toolkit was not easy. I chose the toolkit (steps 1 to 6), because I have no coding background and I want to learn the basics step by step.
+- What was hard and how I got past it: setting up the fork and the tools took time, and choosing between the seven tests and the Founder's Toolkit was not easy. I already have a coding background, but I chose the toolkit (steps 1 to 6) to set up the academy tools in order.
 - What I will learn next on my own: how to set up my founder workspace in step 1, and how to use Claude Code to build a small tool without breaking the rules.
