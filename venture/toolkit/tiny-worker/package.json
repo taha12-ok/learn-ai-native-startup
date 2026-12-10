@@ -1,0 +1,15 @@
+{
+  "name": "tiny-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node --env-file-if-exists=.env src/run.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
